@@ -1,9 +1,9 @@
 {
-  "releaseNotes": "Navbar motion improvements: elastic pill travel and responsive bar movement.",
-  "mandatory": true,
-  "versionName": "4.82",
-  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/nexvyo-android-releases/releases/download/v4.82-v116/NEXVYO-4.82-v116.apk",
-  "sizeBytes": 296367704,
-  "versionCode": 116,
-  "sha256": "2f59443fa078cf4262bef48d7b96cedbae2425dc416595d69907c01ed91c7c95"
+    "mandatory":  true,
+    "versionName":  "4.83",
+    "sha256":  "ffccd218408319df0bf2bba66e62abad93b93f24238e1ae11cb264a54875f643",
+    "versionCode":  117,
+    "sizeBytes":  296367700,
+    "releaseNotes":  "improvments in navbar",
+    "apkUrl":  "https://github.com/moonlightdarkfx987-netizen/nexvyo-android-releases/releases/download/v4.83-v117/NEXVYO-4.83-v117.apk"
 }
