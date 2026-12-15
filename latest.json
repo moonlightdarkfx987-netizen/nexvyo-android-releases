@@ -1,9 +1,9 @@
 {
-    "mandatory":  true,
-    "versionName":  "4.83",
-    "sha256":  "ffccd218408319df0bf2bba66e62abad93b93f24238e1ae11cb264a54875f643",
-    "versionCode":  117,
-    "sizeBytes":  296367700,
-    "releaseNotes":  "improvments in navbar",
-    "apkUrl":  "https://github.com/moonlightdarkfx987-netizen/nexvyo-android-releases/releases/download/v4.83-v117/NEXVYO-4.83-v117.apk"
+  "mandatory": true,
+  "versionName": "4.84",
+  "sha256": "438fd23c6429a35b6c9291a5cc3772cf0adb9c9759f0ac9a172225a5222feccc",
+  "versionCode": 118,
+  "sizeBytes": 296367700,
+  "releaseNotes": "Audio uploads and seekable playback across chats, channels and Saved Messages; app-wide single-audio playback and Saved Messages pinning.",
+  "apkUrl": "https://github.com/moonlightdarkfx987-netizen/nexvyo-android-releases/releases/download/v4.84-v118/NEXVYO-4.84-v118.apk"
 }
